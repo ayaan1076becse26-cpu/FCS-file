@@ -1,0 +1,4 @@
+Practical 5
+
+Aim:
+Process creation and management using system calls: fork(), exec(), wait(); parent-child relationships and process lifecycle in Linux
