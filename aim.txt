@@ -1,0 +1,4 @@
+Practical 4
+
+Aim:
+Basic and user status commands: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
