@@ -1,0 +1,4 @@
+Practical 2
+
+Aim:
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm), and Viewing (cat, less), whereis, whatis and their options
