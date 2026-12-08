@@ -1,0 +1,4 @@
+Practical 6
+
+Aim:
+Linux memory management commands: free, vmstat; memory allocation system calls (malloc, sbrk). Analyse how memory is allocated and utilized by running processes.
