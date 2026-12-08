@@ -1,0 +1,4 @@
+Practical 3
+
+Aim:
+Directory-oriented commands: cd, pwd, mkdir, rmdir and their options
