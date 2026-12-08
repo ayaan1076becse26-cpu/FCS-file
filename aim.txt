@@ -1,0 +1,4 @@
+Practical 10
+
+Aim:
+To understand the basic concepts of cloud computing service models (IaaS, PaaS, and SaaS) and perform a simple cloud-based practical activity.
